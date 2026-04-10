@@ -1,0 +1,15 @@
+{
+  "email": {
+    "smtp_server": "smtp.office365.com",
+    "smtp_port": 587,
+    "sender_email": "mmclit@timesofindia.com",
+    "sender_password": "Vkmmcl@123456",
+    "recipient_email": "c-sanath.adiga@timesofindia.com",
+    "subject": "\ud83c\udf89 Upcoming Important Days - Next 15 Days"
+  },
+  "settings": {
+    "days_ahead": 15,
+    "send_daily": true,
+    "send_time": "15:45"
+  }
+}

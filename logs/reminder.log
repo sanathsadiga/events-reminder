@@ -1,0 +1,36 @@
+2026-04-09 11:29:00,901 - INFO - ✓ Configuration loaded successfully
+2026-04-09 11:29:00,902 - INFO - ✓ Loaded 34 events
+2026-04-09 11:29:00,902 - INFO - ==================================================
+2026-04-09 11:29:00,902 - INFO - 🚀 Events Reminder Started
+2026-04-09 11:29:00,902 - INFO - ==================================================
+2026-04-09 11:29:00,902 - INFO - ✓ Found 21 events in the next 15 days
+2026-04-09 11:29:00,902 - INFO - 
+📌 Events found: 21
+2026-04-09 11:29:00,902 - INFO -   • World Homeopathy Day - 0 days away
+2026-04-09 11:29:00,902 - INFO -   • Birthday - Karunakara Reddy - 0 days away
+2026-04-09 11:29:00,902 - INFO -   • Company Foundation Day - 0 days away
+2026-04-09 11:29:00,902 - INFO -   • World Parkinson's Day - 1 days away
+2026-04-09 11:29:00,902 - INFO -   • Akshaya Tritiya - 1 days away
+2026-04-09 11:29:00,902 - INFO -   • Birthday - M. Krishnappa - 3 days away
+2026-04-09 11:29:00,902 - INFO -   • Dr. B R Ambedkar Jayanthi - 4 days away
+2026-04-09 11:29:00,902 - INFO -   • World Haemophilia Day - 7 days away
+2026-04-09 11:29:00,902 - INFO -   • Good Friday - 8 days away
+2026-04-09 11:29:00,902 - INFO -   • World Heritage Day - 8 days away
+2026-04-09 11:29:00,902 - INFO -   • World Liver Day - 9 days away
+2026-04-09 11:29:00,902 - INFO -   • Akshaya Trithiya Day - 9 days away
+2026-04-09 11:29:00,902 - INFO -   • Quarterly Business Review - 9 days away
+2026-04-09 11:29:00,902 - INFO -   • Basava Jayanthi - 10 days away
+2026-04-09 11:29:00,902 - INFO -   • Project Milestone Completion - 10 days away
+2026-04-09 11:29:00,902 - INFO -   • Mahavir Jayanti - 11 days away
+2026-04-09 11:29:00,902 - INFO -   • World Earth Day - 12 days away
+2026-04-09 11:29:00,902 - INFO -   • National Panchayath Raj Day - 14 days away
+2026-04-09 11:29:00,902 - INFO -   • World Malaria Day - 15 days away
+2026-04-09 11:29:00,902 - INFO -   • World Veterinary Day - 15 days away
+2026-04-09 11:29:00,902 - INFO -   • Annual Awards Ceremony - 15 days away
+2026-04-09 11:29:00,902 - INFO - 
+==================================================
+2026-04-09 11:29:00,903 - INFO - 📧 Connecting to smtp.office365.com...
+2026-04-09 11:29:01,129 - INFO - 🔐 Authenticating...
+2026-04-09 11:29:01,607 - INFO - ✉️  Sending email...
+2026-04-09 11:29:02,160 - INFO - ✓ Email sent successfully!
+2026-04-09 11:29:02,161 - INFO - ==================================================

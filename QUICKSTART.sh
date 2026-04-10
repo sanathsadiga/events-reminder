@@ -1,0 +1,21 @@
+#!/bin/bash
+# Quick start guide for Events Reminder
+
+echo "🎉 Events Reminder - Quick Start"
+echo "=================================="
+echo ""
+echo "Step 1: Run the setup wizard"
+echo "  python3 setup.py"
+echo ""
+echo "Step 2: Update config.json with your Outlook/Gmail credentials"
+echo "  - Use app password, not your account password"
+echo "  - Instructions in README.md"
+echo ""
+echo "Step 3: Test the script"
+echo "  python3 reminder.py"
+echo ""
+echo "Step 4 (Optional): Schedule with cron"
+echo "  crontab -e"
+echo "  Add: 0 9 * * * cd $(pwd) && python3 reminder.py >> logs/reminder.log 2>&1"
+echo ""
+echo "For detailed instructions, see README.md"

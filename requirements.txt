@@ -1,0 +1,7 @@
+# Events Reminder - Requirements
+# This project uses only Python standard library, so no external packages are required!
+# Python 3.7+
+
+# Optional packages for enhanced functionality:
+# python-dotenv==1.0.0  # For loading secrets from .env file
+# schedule==1.2.0       # For scheduled execution without cron

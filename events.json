@@ -1,0 +1,268 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Shri Shiva Kumar Swamiji Jayanthi",
+      "date": "04-01",
+      "description": "Special Features in ROB and Bangalore region",
+      "category": "Religious",
+      "color": "#FFD700"
+    },
+    {
+      "id": 2,
+      "name": "Hanuman Jayanthi",
+      "date": "04-02",
+      "description": "Special feature celebrating the birth of Lord Hanuman",
+      "category": "Religious",
+      "color": "#FF6347"
+    },
+    {
+      "id": 3,
+      "name": "Birthday - Krishna Byre Gowda & M R Seetharam",
+      "date": "04-04",
+      "description": "Special Feature - Bangalore",
+      "category": "Birthday",
+      "color": "#FFD700"
+    },
+    {
+      "id": 4,
+      "name": "Birthday - M. R. Seetharam",
+      "date": "04-04",
+      "description": "Special Feature",
+      "category": "Birthday",
+      "color": "#FFD700"
+    },
+    {
+      "id": 5,
+      "name": "International Day for Mine Awareness",
+      "date": "04-04",
+      "description": "Raising awareness about the dangers of landmines",
+      "category": "International",
+      "color": "#FFB6C1"
+    },
+    {
+      "id": 6,
+      "name": "International Day of Conscience",
+      "date": "04-05",
+      "description": "Recognizing the right to freedom of conscience and belief",
+      "category": "International",
+      "color": "#9370DB"
+    },
+    {
+      "id": 7,
+      "name": "International Day of Sport for Development and Peace",
+      "date": "04-06",
+      "description": "Celebrating the power of sport in developing communities",
+      "category": "International",
+      "color": "#FF6347"
+    },
+    {
+      "id": 8,
+      "name": "World Health Day",
+      "date": "04-07",
+      "description": "Special features - Promoting health awareness",
+      "category": "International",
+      "color": "#32CD32"
+    },
+    {
+      "id": 9,
+      "name": "World Homeopathy Day",
+      "date": "04-10",
+      "description": "Special features celebrating homeopathic medicine",
+      "category": "International",
+      "color": "#90EE90"
+    },
+    {
+      "id": 10,
+      "name": "Birthday - Karunakara Reddy",
+      "date": "04-10",
+      "description": "Special Feature",
+      "category": "Birthday",
+      "color": "#FFD700"
+    },
+    {
+      "id": 11,
+      "name": "Company Foundation Day",
+      "date": "04-10",
+      "description": "Celebrating Times of India Group",
+      "category": "Corporate",
+      "color": "#FF9933"
+    },
+    {
+      "id": 12,
+      "name": "World Parkinson's Day",
+      "date": "04-11",
+      "description": "Raising awareness about Parkinson's disease",
+      "category": "International",
+      "color": "#8B4513"
+    },
+    {
+      "id": 13,
+      "name": "Akshaya Tritiya",
+      "date": "04-11",
+      "description": "Auspicious day in Hindu calendar",
+      "category": "Religious",
+      "color": "#FFD700"
+    },
+    {
+      "id": 14,
+      "name": "Birthday - M. Krishnappa",
+      "date": "04-13",
+      "description": "Special Feature",
+      "category": "Birthday",
+      "color": "#FFD700"
+    },
+    {
+      "id": 15,
+      "name": "Dr. B R Ambedkar Jayanthi",
+      "date": "04-14",
+      "description": "Architect of Indian Constitution",
+      "category": "National (India)",
+      "color": "#138808"
+    },
+    {
+      "id": 17,
+      "name": "World Haemophilia Day",
+      "date": "04-17",
+      "description": "Awareness about bleeding disorders",
+      "category": "International",
+      "color": "#DC143C"
+    },
+    {
+      "id": 18,
+      "name": "Good Friday",
+      "date": "04-18",
+      "description": "Christian commemoration",
+      "category": "Religious",
+      "color": "#8B0000"
+    },
+    {
+      "id": 19,
+      "name": "World Heritage Day",
+      "date": "04-18",
+      "description": "Cultural heritage preservation",
+      "category": "International",
+      "color": "#DAA520"
+    },
+    {
+      "id": 20,
+      "name": "World Liver Day",
+      "date": "04-19",
+      "description": "Liver health awareness",
+      "category": "International",
+      "color": "#8B4513"
+    },
+    {
+      "id": 21,
+      "name": "Akshaya Trithiya Day",
+      "date": "04-19",
+      "description": "Auspicious day in Hindu calendar",
+      "category": "Religious",
+      "color": "#FFD700"
+    },
+    {
+      "id": 22,
+      "name": "Quarterly Business Review",
+      "date": "04-19",
+      "description": "Business strategy meeting",
+      "category": "Corporate",
+      "color": "#4169E1"
+    },
+    {
+      "id": 23,
+      "name": "Basava Jayanthi",
+      "date": "04-20",
+      "description": "Bodhi Vruksha special edition",
+      "category": "Religious",
+      "color": "#FF9933"
+    },
+    {
+      "id": 25,
+      "name": "Mahavir Jayanti",
+      "date": "04-21",
+      "description": "Birth of Lord Mahavira",
+      "category": "Religious",
+      "color": "#FF69B4"
+    },
+    {
+      "id": 26,
+      "name": "World Earth Day",
+      "date": "04-22",
+      "description": "Environmental awareness",
+      "category": "International",
+      "color": "#228B22"
+    },
+    {
+      "id": 27,
+      "name": "National Panchayath Raj Day",
+      "date": "04-24",
+      "description": "Local self-government",
+      "category": "National (India)",
+      "color": "#FF9933"
+    },
+    {
+      "id": 28,
+      "name": "World Malaria Day",
+      "date": "04-25",
+      "description": "Malaria prevention awareness",
+      "category": "International",
+      "color": "#228B22"
+    },
+    {
+      "id": 29,
+      "name": "World Veterinary Day",
+      "date": "04-25",
+      "description": "Veterinary professionals",
+      "category": "International",
+      "color": "#8B4513"
+    },
+    {
+      "id": 30,
+      "name": "Annual Awards Ceremony",
+      "date": "04-25",
+      "description": "Employee recognition",
+      "category": "Corporate",
+      "color": "#FFD700"
+    },
+    {
+      "id": 31,
+      "name": "World Intellectual Property Day",
+      "date": "04-26",
+      "description": "Innovation and creativity",
+      "category": "International",
+      "color": "#FF4500"
+    },
+    {
+      "id": 32,
+      "name": "World Day for Safety and Health at Work",
+      "date": "04-28",
+      "description": "Workplace safety",
+      "category": "International",
+      "color": "#FF4500"
+    },
+    {
+      "id": 33,
+      "name": "International Dance Day",
+      "date": "04-29",
+      "description": "Celebration of dance",
+      "category": "International",
+      "color": "#FF69B4"
+    },
+    {
+      "id": 34,
+      "name": "Arbor Day",
+      "date": "04-29",
+      "description": "Tree conservation",
+      "category": "International",
+      "color": "#00AA00"
+    },
+    {
+      "id": 35,
+      "name": "Birthday - D H Shankaramurty",
+      "date": "04-30",
+      "description": "Special Feature",
+      "category": "Birthday",
+      "color": "#FFD700"
+    }
+  ]
+}
